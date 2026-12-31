@@ -16,7 +16,7 @@
 <ion-content [fullscreen]="true">
   <ion-item lines="none" class="welcome-message">
     <ion-label>
-      <ion-text>Hello</ion-text>
+      <ion-text>Hello to home automation</ion-text>
       <p>Welcome to your Home</p>
     </ion-label>
   </ion-item>
@@ -48,8 +48,7 @@
     <ion-row>
       @for(room of rooms(); track $index){
       <ion-col size="6">
-        <app-room-card [room]="room">
-        </app-room-card>
+        <app-room-card [room]="room"> </app-room-card>
       </ion-col>
       }
     </ion-row>
